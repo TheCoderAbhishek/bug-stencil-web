@@ -1,5 +1,7 @@
 # BugStencil web app
 
+**[Open the live BugStencil app](https://bug-stencil.aridentris.com)**
+
 The web app of BugStencil. A client opens a private link and is guided through a bug report. A developer reads the
 reports, changes their status and copies them as Markdown.
 
