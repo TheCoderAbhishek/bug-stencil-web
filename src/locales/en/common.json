@@ -1,0 +1,74 @@
+{
+  "actions": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "tryAgain": "Try again",
+    "clearFilters": "Clear filters",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "goToReports": "Go to your reports",
+    "skipToContent": "Skip to the content"
+  },
+  "header": {
+    "language": "Language",
+    "theme": "Theme",
+    "account": "Account",
+    "signedInAs": "Signed in as",
+    "signOut": "Sign out"
+  },
+  "theme": { "light": "Light", "dark": "Dark", "system": "System" },
+  "optional": "Optional",
+  "loading": "Loading",
+  "severity": {
+    "label": "Severity",
+    "Low": "Low",
+    "Medium": "Medium",
+    "High": "High",
+    "Critical": "Critical"
+  },
+  "status": {
+    "label": "Status",
+    "Open": "Open",
+    "InProgress": "In Progress",
+    "Resolved": "Resolved",
+    "Closed": "Closed"
+  },
+  "frequency": {
+    "Always": "Always",
+    "Sometimes": "Sometimes",
+    "Once": "Once",
+    "Unknown": "Not sure"
+  },
+  "score": {
+    "outOf": "/ 100",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points",
+    "summary": "Score {{score}} out of 100, {{band}}",
+    "supplied": "supplied",
+    "missing": "missing",
+    "band": {
+      "Incomplete": "Incomplete",
+      "NeedsMoreDetails": "Needs more details",
+      "Useful": "Useful",
+      "Comprehensive": "Comprehensive"
+    },
+    "item": {
+      "titleAndDescription": "Title and description",
+      "steps": "Steps",
+      "expected": "Expected result",
+      "actual": "Actual result",
+      "screenshot": "Screenshot",
+      "environment": "Environment",
+      "frequency": "Frequency"
+    }
+  },
+  "notFound": {
+    "title": "We can’t find that page",
+    "body": "It may not exist, or you may not have access to it."
+  },
+  "unexpected": {
+    "title": "Something went wrong",
+    "body": "Try again. If it keeps failing, reload the page.",
+    "bodyWithTrace": "Try again. If it keeps failing, share this trace ID: {{traceId}}"
+  }
+}

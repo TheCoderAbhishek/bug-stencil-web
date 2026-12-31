@@ -1,0 +1,7 @@
+{
+  "network": "We couldn’t reach BugStencil. Check your connection and try again.",
+  "unexpected": "That didn’t work. Try again.",
+  "unexpectedWithTrace": "That didn’t work. Try again. If it keeps failing, share this trace ID: {{traceId}}",
+  "notFound": "That project is no longer available. Reload the page to see the latest list.",
+  "csrf": "Your browser session changed. Reload the page and try again."
+}

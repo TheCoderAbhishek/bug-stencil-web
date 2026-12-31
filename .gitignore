@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.vs/
+.idea/
+
+# Local certificates, settings and data. This repository is public.
+.cert/
+.env*
+!.env.example
+*.pem
+*.key
+*.pfx

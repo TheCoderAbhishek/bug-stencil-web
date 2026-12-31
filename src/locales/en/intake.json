@@ -1,0 +1,129 @@
+{
+  "title": "Report a problem",
+  "lead": "Tell the team what went wrong so they can find it and fix it.",
+  "privacy": "Leave out passwords, card numbers and other people’s details. Only the project owner can read your report.",
+  "loading": "Loading the form",
+  "progress": {
+    "label": "Your report so far",
+    "next": "Next: {{item}}",
+    "complete": "All report details supplied."
+  },
+  "section": {
+    "describe": "What went wrong?",
+    "reproduce": "How can we make it happen again?",
+    "evidence": "What did you see?",
+    "submit": "Check and send"
+  },
+  "field": {
+    "title": "Title",
+    "titlePlaceholder": "Pay button stops responding",
+    "titleHint": "A short summary, 5 to 120 characters.",
+    "description": "Description",
+    "descriptionPlaceholder": "Tell us what you noticed",
+    "descriptionHint": "5 to 2,000 characters.",
+    "pageUrl": "Affected page",
+    "pageUrlPlaceholder": "/checkout",
+    "pageUrlHint": "Paste the page address or a path such as /checkout.",
+    "severity": "How serious is it?",
+    "steps": "What did you do, in order?",
+    "stepsHint": "Write one action in each row.",
+    "step": "Step {{number}}",
+    "stepPlaceholder": "For example: Open cart",
+    "addStep": "Add step",
+    "removeStep": "Remove step {{number}}",
+    "actual": "What happened?",
+    "actualPlaceholder": "Button freezes",
+    "actualHint": "5 to 1,500 characters.",
+    "expected": "What should have happened?",
+    "expectedPlaceholder": "Payment page opens",
+    "expectedHint": "Adds 15 points to your report.",
+    "frequency": "How often does it happen?"
+  },
+  "severityHelp": {
+    "Low": "Cosmetic. Nothing is blocked.",
+    "Medium": "Something fails, but there is another way.",
+    "High": "A key task cannot be finished.",
+    "Critical": "The whole site is blocked or data may be lost."
+  },
+  "steps": {
+    "added": "Step {{number}} added",
+    "removed": "Step {{number}} removed"
+  },
+  "screenshot": {
+    "label": "Screenshot",
+    "hint": "Cover names, passwords and card details before you add it.",
+    "choose": "Choose a screenshot",
+    "rule": "One PNG or JPEG, up to 5 MB",
+    "added": "Screenshot added",
+    "file": "{{type}}, {{size}}",
+    "preview": "Your screenshot",
+    "replace": "Replace",
+    "remove": "Remove",
+    "chooseAnother": "Choose another",
+    "removed": "Screenshot removed",
+    "rejectedTitle": "This file can’t be used",
+    "rejectedBody": "Choose a PNG or JPEG that is 5 MB or smaller, or send the report without it.",
+    "tooManyPixels": "This image has more than 12 megapixels. Choose a smaller one, or send the report without it.",
+    "unreadable": "This image is damaged or incomplete. Choose another one, or send the report without it."
+  },
+  "device": {
+    "label": "Your device",
+    "hint": "We detected this from the device you are using now. Change it if the problem happened on another one.",
+    "change": "Change",
+    "browser": "Browser",
+    "platform": "Platform",
+    "width": "Screen width",
+    "height": "Screen height",
+    "size": "{{width}} × {{height}}",
+    "unknown": "Unknown",
+    "other": "Other",
+    "confirm": "These details are correct",
+    "leaveOut": "Leave out device details",
+    "leftOut": "Your report will not include device details.",
+    "add": "Add device details"
+  },
+  "send": {
+    "needed": "To send, add a title, a description, one step and what happened.",
+    "ready": "You can send this now. Extra details help the team, but they are not required.",
+    "submit": "Send report",
+    "sending": "Sending your report"
+  },
+  "error": {
+    "summary_one": "Fix {{count}} thing, then send again",
+    "summary_other": "Fix {{count}} things, then send again",
+    "titleShort": "Use at least 5 characters, for example “Pay button stops responding”.",
+    "descriptionShort": "Describe what you noticed in at least 5 characters.",
+    "actualShort": "Tell us what happened in at least 5 characters.",
+    "expectedShort": "Use at least 3 characters, or leave this empty.",
+    "tooLong": "Use {{max}} characters or fewer. You have {{length}}.",
+    "pageUrl": "Use an address that starts with https://, or a path such as /checkout.",
+    "stepsNone": "Add at least one step, for example “Open cart”.",
+    "stepsMany": "Use 20 steps or fewer.",
+    "stepShort": "Use at least 2 characters, or remove this step.",
+    "deviceRequired": "Add this, or clear the box below.",
+    "dimension": "Use a whole number from 1 to 32768.",
+    "other": "Check this answer."
+  },
+  "failure": {
+    "title": "Your report was not sent",
+    "body": "Everything you entered is still here. Check your connection and send it again.",
+    "bodyWithTrace": "Everything you entered is still here. Check your connection and send it again. If it keeps failing, share this trace ID: {{traceId}}",
+    "waitTitle_one": "Please wait {{count}} second",
+    "waitTitle_other": "Please wait {{count}} seconds",
+    "waitBody": "This link received many reports in a short time. Your report is still here, so you can send it again soon."
+  },
+  "receipt": {
+    "title": "Report {{reference}} received.",
+    "body": "Thank you. Keep this number in case the team asks you about the report.",
+    "score": "{{score}} / 100 · {{band}}",
+    "another": "Report another problem"
+  },
+  "unavailable": {
+    "title": "This link isn’t working",
+    "body": "It may have been replaced or turned off. Ask the person who sent it for a new link."
+  },
+  "loadFailed": {
+    "title": "We couldn’t load this form",
+    "body": "Check your connection and try again."
+  }
+}

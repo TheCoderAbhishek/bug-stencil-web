@@ -1,0 +1,462 @@
+{
+  "description": "Shared scoring examples. The service and the web app must both pass every case.",
+  "cases": [
+    {
+      "name": "Empty form",
+      "input": {
+        "title": "",
+        "description": "",
+        "steps": [
+          ""
+        ],
+        "expected": null,
+        "actual": "",
+        "hasScreenshot": false,
+        "environment": null,
+        "frequency": "Unknown"
+      },
+      "expected": {
+        "score": 0,
+        "band": "Incomplete",
+        "missing": [
+          "steps",
+          "titleAndDescription",
+          "expected",
+          "actual",
+          "screenshot",
+          "environment",
+          "frequency"
+        ]
+      }
+    },
+    {
+      "name": "Required answers only",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": null,
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": null,
+        "frequency": "Unknown"
+      },
+      "expected": {
+        "score": 55,
+        "band": "NeedsMoreDetails",
+        "missing": [
+          "expected",
+          "screenshot",
+          "environment",
+          "frequency"
+        ]
+      }
+    },
+    {
+      "name": "Expected result added",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": null,
+        "frequency": "Unknown"
+      },
+      "expected": {
+        "score": 70,
+        "band": "Useful",
+        "missing": [
+          "screenshot",
+          "environment",
+          "frequency"
+        ]
+      }
+    },
+    {
+      "name": "Worked example without a screenshot",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 85,
+        "band": "Useful",
+        "missing": [
+          "screenshot"
+        ]
+      }
+    },
+    {
+      "name": "Worked example with a screenshot",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": true,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 100,
+        "band": "Comprehensive",
+        "missing": []
+      }
+    },
+    {
+      "name": "Highest score that is still Incomplete",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          ""
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": null,
+        "frequency": "Unknown"
+      },
+      "expected": {
+        "score": 45,
+        "band": "Incomplete",
+        "missing": [
+          "steps",
+          "screenshot",
+          "environment",
+          "frequency"
+        ]
+      }
+    },
+    {
+      "name": "Lowest score in Needs more details",
+      "input": {
+        "title": "Pay",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": null,
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Unknown"
+      },
+      "expected": {
+        "score": 50,
+        "band": "NeedsMoreDetails",
+        "missing": [
+          "titleAndDescription",
+          "expected",
+          "screenshot",
+          "frequency"
+        ]
+      }
+    },
+    {
+      "name": "Highest score in Needs more details",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": null,
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Unknown"
+      },
+      "expected": {
+        "score": 65,
+        "band": "NeedsMoreDetails",
+        "missing": [
+          "expected",
+          "screenshot",
+          "frequency"
+        ]
+      }
+    },
+    {
+      "name": "Lowest score in Comprehensive",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": true,
+        "environment": null,
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 90,
+        "band": "Comprehensive",
+        "missing": [
+          "environment"
+        ]
+      }
+    },
+    {
+      "name": "Blank steps are ignored",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "  ",
+          "Open cart",
+          "",
+          " Tap Pay "
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 85,
+        "band": "Useful",
+        "missing": [
+          "screenshot"
+        ]
+      }
+    },
+    {
+      "name": "Only blank steps earn nothing",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          " ",
+          ""
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 60,
+        "band": "NeedsMoreDetails",
+        "missing": [
+          "steps",
+          "screenshot"
+        ]
+      }
+    },
+    {
+      "name": "One invalid step loses all step points",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "x"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 60,
+        "band": "NeedsMoreDetails",
+        "missing": [
+          "steps",
+          "screenshot"
+        ]
+      }
+    },
+    {
+      "name": "Unconfirmed device earns nothing",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": false
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 75,
+        "band": "Useful",
+        "missing": [
+          "screenshot",
+          "environment"
+        ]
+      }
+    },
+    {
+      "name": "Device without a height earns nothing",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": null,
+          "confirmed": true
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 75,
+        "band": "Useful",
+        "missing": [
+          "screenshot",
+          "environment"
+        ]
+      }
+    },
+    {
+      "name": "Unknown frequency earns nothing",
+      "input": {
+        "title": "Pay button freezes",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Unknown"
+      },
+      "expected": {
+        "score": 80,
+        "band": "Useful",
+        "missing": [
+          "screenshot",
+          "frequency"
+        ]
+      }
+    },
+    {
+      "name": "Spaces do not count toward the minimum length",
+      "input": {
+        "title": "  Pay  ",
+        "description": "Cart stays open.",
+        "steps": [
+          "Open cart",
+          "Tap Pay"
+        ],
+        "expected": "Payment page opens.",
+        "actual": "Button freezes.",
+        "hasScreenshot": false,
+        "environment": {
+          "browser": "Chrome",
+          "platform": "Android",
+          "width": 412,
+          "height": 915,
+          "confirmed": true
+        },
+        "frequency": "Always"
+      },
+      "expected": {
+        "score": 70,
+        "band": "Useful",
+        "missing": [
+          "titleAndDescription",
+          "screenshot"
+        ]
+      }
+    }
+  ]
+}

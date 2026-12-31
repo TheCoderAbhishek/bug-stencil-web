@@ -1,0 +1,60 @@
+{
+  "title": "Projects",
+  "project": "Project",
+  "all": "All projects",
+  "create": "Create project",
+  "rename": "Rename project",
+  "linkOn": "Link on",
+  "linkOff": "Link off",
+  "loadFailed": "We couldn’t load your projects",
+  "empty": {
+    "title": "Create your first project",
+    "body": "A project holds one reporting link and the reports it collects."
+  },
+  "noReports": {
+    "title": "No reports yet",
+    "linkOff": "Create a link and send it to your client to start collecting reports.",
+    "linkOn": "Send the link to your client. Reports show up here.",
+    "all": "Open a project to create its reporting link. Reports from all projects show up here."
+  },
+  "link": {
+    "label": "Reporting link",
+    "onTitle": "Reporting link is on",
+    "offTitle": "Reporting link is off",
+    "freshBody": "Save this link now. For safety, we can’t show it again.",
+    "onBody": "Anyone with the link can send a report. They can’t see other reports.",
+    "offBody": "Nobody can send reports to this project right now.",
+    "create": "Create link",
+    "copy": "Copy link",
+    "rotate": "Rotate",
+    "disable": "Disable",
+    "rotateLink": "Rotate link",
+    "disableLink": "Disable link",
+    "moreActions": "More link actions"
+  },
+  "dialog": {
+    "createLead": "Reporters see this name at the top of the form.",
+    "name": "Project name",
+    "nameHint": "Up to 100 characters.",
+    "namePlaceholder": "Acme Store",
+    "nameRequired": "Enter a project name.",
+    "nameLong": "Use 100 characters or fewer.",
+    "saveName": "Save name",
+    "rotateTitle": "Rotate the reporting link?",
+    "rotateBody": "The current link stops working straight away. Anyone who has it needs the new one. Your reports stay here.",
+    "disableTitle": "Disable the reporting link?",
+    "disableBody": "Nobody can send reports until you create a new link. Your reports stay here.",
+    "lostTitle": "This link can’t be shown again",
+    "lostBody": "For safety, we only show a link once, right after you create it. Rotate it to get a new one. The current link stops working straight away.",
+    "copyTitle": "Copy the link yourself",
+    "copyBody": "Your browser blocked the clipboard. The link below is selected, so press Ctrl+C or ⌘C."
+  },
+  "toast": {
+    "created": "Project created",
+    "renamed": "Project renamed",
+    "linkCreated": "Reporting link created",
+    "linkRotated": "New link created. The old one no longer works.",
+    "linkDisabled": "Reporting link disabled",
+    "linkCopied": "Link copied"
+  }
+}

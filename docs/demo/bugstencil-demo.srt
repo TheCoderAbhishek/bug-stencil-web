@@ -1,0 +1,92 @@
+1
+00:00:00,150 --> 00:00:06,718
+BugStencil turns a client's vague complaint
+into a bug report that a developer can act on.
+
+2
+00:00:06,989 --> 00:00:12,405
+A developer starts by creating an account
+with an email address and a password.
+
+3
+00:00:12,675 --> 00:00:19,077
+After signing in, they create a project for the client's website.
+
+4
+00:00:19,347 --> 00:00:28,148
+Each project has a private reporting link. It is shown only
+once, so the developer copies it and sends it to the client.
+
+5
+00:00:28,422 --> 00:00:34,248
+The client opens the link on a phone. No account and no app are needed.
+
+6
+00:00:34,518 --> 00:00:40,084
+If something important is missing, the form says exactly what to fix.
+
+7
+00:00:40,355 --> 00:00:46,802
+The client describes the problem in
+plain words and says how serious it is.
+
+8
+00:00:47,072 --> 00:00:56,097
+Simple questions collect the steps, what
+happened, and what should have happened.
+
+9
+00:00:56,367 --> 00:01:02,756
+The score at the top rises with every useful
+detail, and suggests what to add next.
+
+10
+00:01:03,026 --> 00:01:07,755
+A screenshot and confirmed device details complete the report.
+
+11
+00:01:08,026 --> 00:01:12,433
+The client sends the report and gets a reference number.
+
+12
+00:01:12,703 --> 00:01:21,243
+The report arrives in the developer's inbox. For this
+demo, the inbox also holds a few sample reports.
+
+13
+00:01:21,513 --> 00:01:26,435
+Filters for status and severity show what needs attention first.
+
+14
+00:01:26,705 --> 00:01:33,368
+The report page brings together the steps, the
+result, the screenshot, the device and the score.
+
+15
+00:01:33,638 --> 00:01:37,866
+The developer moves the report from Open to In Progress.
+
+16
+00:01:38,136 --> 00:01:41,980
+One click copies the whole report as Markdown.
+
+17
+00:01:42,253 --> 00:01:48,213
+It can be pasted into any issue tracker, and it links back to the report.
+
+18
+00:01:48,483 --> 00:01:52,949
+When testing ends, the developer turns the link off.
+
+19
+00:01:53,219 --> 00:01:57,936
+From that moment, the client's old link no longer works.
+
+20
+00:01:58,206 --> 00:02:04,805
+There is also a dark theme, and every page
+works with the keyboard and on small screens.
+
+21
+00:02:05,075 --> 00:02:12,835
+BugStencil. Clear reports from clients, and less guessing for developers.

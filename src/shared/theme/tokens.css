@@ -1,0 +1,142 @@
+/*
+ * Design tokens from the Figma file "BugStencil — Product Design v2.1", page 01 Foundations.
+ * Names match the Figma variables: "surface/page" is --surface-page and the class bg-surface-page.
+ */
+:root {
+  color-scheme: light;
+
+  --maroon-50: #fbf3f5;
+  --maroon-100: #f6e3e8;
+  --maroon-200: #ebc3cd;
+  --maroon-300: #db97a8;
+  --maroon-450: #b8405f;
+  --maroon-500: #a83553;
+  --maroon-600: #8c1d3f;
+  --maroon-700: #74142f;
+  --maroon-800: #5a0f25;
+  --maroon-900: #3f0a1a;
+  --maroon-950: #2a0a15;
+  --gold-50: #fdf8ea;
+  --gold-200: #f1d98e;
+  --gold-250: #efcf7a;
+  --gold-300: #e6c158;
+  --gold-400: #d8a933;
+  --gold-500: #be8d1e;
+  --gold-600: #966c12;
+  --gold-700: #73520f;
+  --gold-800: #543c0d;
+  --gold-900: #33270d;
+
+  --surface-page: #faf8f9;
+  --surface-base: #ffffff;
+  --surface-sunken: #f3eff1;
+  --surface-raised: #ffffff;
+  --surface-header: var(--maroon-900);
+  --surface-header-raised: var(--maroon-800);
+  --border-subtle: #e6dfe2;
+  --border-control: #8a7c82;
+  --border-header: var(--maroon-700);
+  --text-primary: #1c1518;
+  --text-muted: #5e5258;
+  --text-on-header: var(--maroon-100);
+  --text-on-header-brand: var(--gold-300);
+  --action-primary: var(--maroon-700);
+  --action-primary-hover: var(--maroon-800);
+  --action-on-primary: #ffffff;
+  --action-soft: var(--maroon-50);
+  --action-soft-border: var(--maroon-200);
+  --action-text: var(--maroon-700);
+  --action-disabled: #e6dfe2;
+  --action-on-disabled: #5e5258;
+  --gold-fill: var(--gold-400);
+  --gold-text: var(--gold-700);
+  --gold-soft: var(--gold-50);
+  --gold-border: var(--gold-600);
+  --gold-line: var(--gold-200);
+  --focus-ring: var(--gold-600);
+  --danger-text: #b0330f;
+  --danger-soft: #fef1ec;
+  --danger-solid: #b0330f;
+  --danger-line: #f5c4b3;
+  --success-text: #17704a;
+  --success-soft: #eaf6f0;
+  --success-line: #b5dec9;
+  --info-text: #2b5c8a;
+  --info-soft: #edf4fa;
+  --info-line: #bad3e8;
+  --severity-on: var(--maroon-600);
+  --severity-off: #d2c8cc;
+  --stencil-plate: var(--maroon-900);
+  --stencil-slot: var(--maroon-700);
+  --overlay-scrim: rgb(28 21 24 / 0.6);
+
+  /* Materials. They look the same in both themes. */
+  --material-plate: linear-gradient(
+    to bottom right,
+    var(--maroon-800) 10%,
+    var(--maroon-900) 54%,
+    var(--maroon-950) 90%
+  );
+  --material-gold: linear-gradient(
+    to bottom right,
+    var(--gold-200) 10%,
+    var(--gold-400) 46%,
+    var(--gold-500) 90%
+  );
+  --material-hairline: linear-gradient(
+    to bottom right,
+    rgb(230 193 88 / 0.75) 10%,
+    rgb(190 141 30 / 0.25) 50%,
+    rgb(230 193 88 / 0.55) 90%
+  );
+
+  --shadow-card: 0 1px 2px rgb(51 10 23 / 0.05), 0 10px 30px rgb(51 10 23 / 0.07);
+  --shadow-popover: 0 2px 6px rgb(41 10 20 / 0.08), 0 12px 28px rgb(41 10 20 / 0.14);
+  --shadow-dialog: 0 4px 10px rgb(41 10 20 / 0.1), 0 24px 56px rgb(41 10 20 / 0.22);
+  --shadow-plate: 0 2px 6px rgb(51 10 23 / 0.18), 0 18px 44px rgb(51 10 23 / 0.22);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --surface-page: #150d10;
+  --surface-base: #20161a;
+  --surface-sunken: #1a1114;
+  --surface-raised: #2a1e23;
+  --surface-header: var(--maroon-950);
+  --surface-header-raised: #3a1522;
+  --border-subtle: #3a2c32;
+  --border-control: #8a7880;
+  --border-header: var(--maroon-800);
+  --text-primary: #f5eff1;
+  --text-muted: #bdaeb4;
+  --text-on-header: #f5eff1;
+  --action-primary: var(--maroon-450);
+  --action-primary-hover: var(--maroon-500);
+  --action-soft: #3a1522;
+  --action-soft-border: var(--maroon-600);
+  --action-text: #f0a9ba;
+  --action-disabled: #3a2c32;
+  --action-on-disabled: #bdaeb4;
+  --gold-fill: var(--gold-300);
+  --gold-text: var(--gold-250);
+  --gold-soft: var(--gold-900);
+  --gold-border: var(--gold-500);
+  --gold-line: var(--gold-800);
+  --focus-ring: var(--gold-300);
+  --danger-text: #ff9a78;
+  --danger-soft: #3b1a10;
+  --danger-solid: #c2410c;
+  --danger-line: #7a2a12;
+  --success-text: #6fd3a3;
+  --success-soft: #10301f;
+  --success-line: #1f5a40;
+  --info-text: #8ec1ee;
+  --info-soft: #13283a;
+  --info-line: #27506f;
+  --severity-on: var(--maroon-300);
+  --severity-off: #55434a;
+  --stencil-plate: var(--maroon-950);
+  --stencil-slot: var(--maroon-800);
+  --overlay-scrim: rgb(21 13 16 / 0.6);
+}

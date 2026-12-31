@@ -1,0 +1,72 @@
+{
+  "allSeverities": "All severities",
+  "filter": "Filter",
+  "removeSeverity": "Show all severities",
+  "all": "All",
+  "statusFilter": "Filter by status",
+  "table": {
+    "caption": "Reports, newest first",
+    "reference": "Reference",
+    "title": "Title",
+    "project": "Project",
+    "score": "Score",
+    "received": "Received"
+  },
+  "paging": {
+    "label": "Pages",
+    "range": "{{from}}–{{to}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "noMatches": {
+    "title": "No reports match these filters",
+    "body": "Try another severity or status."
+  },
+  "loading": "Loading reports",
+  "loadFailed": {
+    "title": "We couldn’t load your reports",
+    "one": "We couldn’t load this report"
+  },
+  "detail": {
+    "back": "All reports",
+    "changeStatus": "Change status",
+    "moveFrom": "Move from {{status}} to",
+    "copyMarkdown": "Copy Markdown",
+    "description": "Description",
+    "steps": "Steps",
+    "actual": "What happened",
+    "expected": "What should have happened",
+    "screenshot": "Screenshot",
+    "screenshotAlt": "Screenshot sent with {{reference}}",
+    "screenshotOpen": "Open the full-size screenshot in a new tab",
+    "screenshotFailed": "The screenshot could not be loaded.",
+    "notSupplied": "Not supplied",
+    "score": "Score",
+    "details": "Details",
+    "affectedPage": "Affected page",
+    "frequency": "How often",
+    "screen": "Screen",
+    "browser": "Browser",
+    "platform": "Platform",
+    "device": "Device details",
+    "confirmed": "Confirmed by the reporter",
+    "notConfirmed": "Not confirmed",
+    "received": "Received",
+    "updated": "Last updated"
+  },
+  "statusChanged": "Status changed to {{status}}",
+  "conflict": {
+    "title": "This report changed while you had it open",
+    "body": "It is now {{status}}. We loaded the latest version, so check it before you change the status."
+  },
+  "markdown": {
+    "copied": "Markdown copied",
+    "manualTitle": "Copy the Markdown yourself",
+    "manualBody": "Your browser blocked the clipboard. The text below is selected, so press Ctrl+C or ⌘C.",
+    "manualLabel": "Report as Markdown"
+  },
+  "notFound": {
+    "title": "We can’t find that report",
+    "body": "It may not exist, or you may not have access to it."
+  }
+}
